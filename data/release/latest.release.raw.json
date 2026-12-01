@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 22299,
       "digest": "sha256:03662a394910dbf385460ef00b7d88d05d1f8dcd1651f6d650ac8eda6914efea",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-installer.ps1"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 52116,
       "digest": "sha256:8303a8c052ad13bcccdd556dedc07a9b2b9b326557f717cfe232b6e04b3729df",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-installer.sh"
