@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:b782f35d8b1064c94785f6a9133e28ebb307d7fbd4a3457e3cba112bdbcb9e63",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-aarch64-apple-darwin.tar.xz.sha256"
