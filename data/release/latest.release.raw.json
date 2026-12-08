@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1776336,
       "digest": "sha256:f714a83fd235de9646a25822cba249178e16cae2e0296d347b3f864e6bd000f2",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-x86_64-apple-darwin.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:2242307a7e988e2ab41fc1942450395684447e63ffd0728bf52222a096524480",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-x86_64-apple-darwin.tar.xz.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3260416,
       "digest": "sha256:4dda3b1f0eb4ef4c5a619523d0ddcc8fd859f6c134334dd747ae46808db44faa",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-x86_64-pc-windows-msvc.msi"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:28d88356758df624365466a87d9d8a2aa8f9fcee7ef3778702ea565593c7302b",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-06-13T22:46:51Z",
       "updated_at": "2026-06-13T22:46:51Z",
       "browser_download_url": "https://github.com/orhun/flawz/releases/download/v0.4.1/flawz-x86_64-pc-windows-msvc.msi.sha256"
