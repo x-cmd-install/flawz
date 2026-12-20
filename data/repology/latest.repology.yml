@@ -119,7 +119,7 @@
   binname: flawz
   visiblename: security/flawz
   version: 0.4.1
-  origversion: 0.4.1_3
+  origversion: 0.4.1_4
   status: newest
   summary: Terminal UI for browsing security vulnerabilities (CVEs)
   maintainers:
@@ -215,7 +215,7 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: flawz
   visiblename: flawz
   version: 0.4.1
@@ -227,15 +227,15 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: flawz
-  binname: flawz
   visiblename: flawz
   version: 0.4.1
-  origversion: 0.4.1-1
+  origversion: null
   status: newest
-  summary: A Terminal UI for browsing security vulnerabilities (CVEs)
+  summary: Terminal UI for browsing CVEs
+  maintainers:
+    - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
     - Apache-2.0
